@@ -1,0 +1,1 @@
+# Parcial---Soporte-de-plataforma-2026-I-Diurno
